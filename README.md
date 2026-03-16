@@ -2,7 +2,7 @@
 
 A web application that predicts California housing prices using an Artificial Neural Network (ANN). Built with **FastAPI** for the backend API and **Streamlit** for the frontend interface.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 ANN_ASSIGNMENT/
@@ -16,7 +16,7 @@ ANN_ASSIGNMENT/
 └── README.md           # This file
 ```
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Install Dependencies
 
@@ -55,7 +55,7 @@ The Streamlit app will open at `http://localhost:8501`
 | `/model/info` | GET | Get model information and metrics |
 | `/predict` | POST | Make a housing price prediction |
 
-## 🔧 Example Prediction Request
+##  Example Prediction Request
 
 ```python
 import requests
