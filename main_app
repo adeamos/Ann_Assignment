@@ -1,0 +1,7 @@
+training.ipynb
+requirement.txt
+correlation_matrix
+histogram_numerical_features.png
+housing_ann_model.keras
+loss_vs-epoch.png
+scaler.pkl
