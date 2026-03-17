@@ -1,0 +1,2 @@
+Explanation of Loss vs Epoch Plot:
+The train loss curve shows how well the model learns on the training data, while the validation loss curve shows how well it generalizes to unseen data. A steady decrease in both indicates healthy learning. If the training loss drops while validation loss increases, it signifies overfitting. Here, early stopping (patience=10) and restore_best_weights prevents severe overfitting.

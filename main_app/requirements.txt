@@ -9,3 +9,6 @@ matplotlib
 tensorflow
 seaborn
 keras-tuner
+streamlit
+requests
+pydantic
